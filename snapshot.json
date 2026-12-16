@@ -1,57 +1,57 @@
 {
- "updated": "2026-12-15T22:54:49+00:00",
+ "updated": "2026-12-16T00:02:57+00:00",
  "sources": {
   "etf": {
    "ok": false,
-   "at": "2026-12-15T22:54:50+00:00",
+   "at": "2026-12-16T00:02:58+00:00",
    "error": "Farside 表格中未找到 Total 列 (页面结构可能已变)",
    "fallback": "无可用数据"
   },
   "stable": {
    "ok": true,
-   "at": "2026-12-15T22:54:50+00:00"
+   "at": "2026-12-16T00:02:58+00:00"
   },
   "macro": {
    "ok": false,
-   "at": "2026-12-15T22:55:10+00:00",
+   "at": "2026-12-16T00:03:18+00:00",
    "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)",
    "fallback": "无可用数据"
   },
   "premium": {
    "ok": false,
-   "at": "2026-12-15T22:55:10+00:00",
+   "at": "2026-12-16T00:03:18+00:00",
    "error": "451 Client Error:  for url: https://api.binance.com/api/v3/ticker/price?symbol=BTCUSDT",
    "fallback": "无可用数据"
   },
   "derivs": {
    "ok": false,
-   "at": "2026-12-15T22:55:10+00:00",
+   "at": "2026-12-16T00:03:18+00:00",
    "error": "451 Client Error:  for url: https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=1d&limit=500",
    "fallback": "无可用数据"
   },
   "trend": {
    "ok": false,
-   "at": "2026-12-15T22:55:10+00:00",
+   "at": "2026-12-16T00:03:19+00:00",
    "error": "451 Client Error:  for url: https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&limit=500",
    "fallback": "无可用数据"
   },
   "cot": {
    "ok": true,
-   "at": "2026-12-15T22:55:11+00:00"
+   "at": "2026-12-16T00:03:19+00:00"
   },
   "onchain": {
    "ok": false,
-   "at": "2026-12-15T22:55:11+00:00",
+   "at": "2026-12-16T00:03:19+00:00",
    "error": "未设置 KOTE_API_KEY（需在 GitHub 仓库 Secrets 中添加免费 Key）",
    "fallback": "无可用数据"
   },
   "deribit": {
    "ok": true,
-   "at": "2026-12-15T22:55:11+00:00"
+   "at": "2026-12-16T00:03:20+00:00"
   },
   "extra": {
    "ok": true,
-   "at": "2026-12-15T22:56:32+00:00"
+   "at": "2026-12-16T00:04:40+00:00"
   }
  },
  "notes": {
@@ -3362,7 +3362,7 @@
   "2026-12-12": 280854481623.0,
   "2026-12-13": 281088810373.0,
   "2026-12-14": 281059983985.0,
-  "2026-12-15": 280716168431.25
+  "2026-12-15": 280716939441.45
  },
  "macro": null,
  "premium": null,
@@ -3403,11 +3403,11 @@
  },
  "onchain": null,
  "deribit": {
-  "put_call_oi": 0.8151,
-  "btc_options_oi": 486489.7,
-  "dvol": 71.78,
-  "dvol_chg_7d": -0.0507,
-  "asof": "2026-12-15"
+  "put_call_oi": 0.8163,
+  "btc_options_oi": 487750.9,
+  "dvol": 73.65,
+  "dvol_chg_7d": -0.0244,
+  "asof": "2026-12-16"
  },
  "extra": {
   "dxy": {
@@ -3443,7 +3443,7 @@
   {
    "cat": "资金",
    "name": "稳定币总市值(美元)",
-   "value": 280716168431.25,
+   "value": 280716939441.45,
    "asof": "2026-12-15",
    "status": "ok",
    "note": ""
@@ -3500,7 +3500,7 @@
    "cat": "现货",
    "name": "Coinbase溢价(美国需求代理)",
    "value": null,
-   "asof": "2026-12-15",
+   "asof": "2026-12-16",
    "status": "miss",
    "note": "451 Client Error:  for url: https://api."
   },
@@ -3539,16 +3539,16 @@
   {
    "cat": "期权",
    "name": "Deribit BTC 看跌/看涨持仓比",
-   "value": 0.8151,
-   "asof": "2026-12-15",
+   "value": 0.8163,
+   "asof": "2026-12-16",
    "status": "ok",
    "note": ""
   },
   {
    "cat": "期权",
    "name": "BTC 隐含波动率 DVOL",
-   "value": 71.78,
-   "asof": "2026-12-15",
+   "value": 73.65,
+   "asof": "2026-12-16",
    "status": "ok",
    "note": ""
   },
@@ -3556,7 +3556,7 @@
    "cat": "趋势",
    "name": "BTC现价偏离200日均线",
    "value": null,
-   "asof": "2026-12-15",
+   "asof": "2026-12-16",
    "status": "miss",
    "note": "451 Client Error:  for url: https://api."
   },
